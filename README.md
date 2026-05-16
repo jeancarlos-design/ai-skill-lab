@@ -12,7 +12,7 @@ claude install jecar/ai-skill-lab
 
 | Skill | Description | Status |
 |-------|-------------|--------|
-| [opportunity-solution-tree](./skills/opportunity-solution-tree/SKILL.md) | Build and explore Opportunity Solution Trees (OST) for product discovery | 🚧 WIP |
+| [opportunity-solution-tree](./skills/opportunity-solution-tree/SKILL.md) | Cria, estrutura e visualiza Opportunity Solution Trees (OST) baseadas na metodologia de Teresa Torres | ✅ |
 
 ## Adding a new skill
 
